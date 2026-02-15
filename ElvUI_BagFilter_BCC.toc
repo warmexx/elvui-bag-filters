@@ -1,0 +1,15 @@
+## Interface: 20505
+## Title: |cff1784d1ElvUI|r |cfd9b9b9bTBC|r Bag Filters
+## Version: @project-version@
+## Author: Warmexx [Neighbours]
+## Dependencies: ElvUI
+## X-Date: @project-date-iso@
+## X-Donate: PayPal:warmexx AT wow-neighbours DOT com
+## X-Website: https://github.com/warmexx/elvui-bag-filters
+## X-Curse-Project-ID: 49767
+## X-WoWI-ID: 26030
+## X-Wago-ID: WL6JJj6v
+
+BCC\ItemClass.lua
+
+Core\Load.xml
