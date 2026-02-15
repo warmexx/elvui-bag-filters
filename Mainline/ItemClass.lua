@@ -9,7 +9,10 @@ local ItemConsumableSubclass = {
     FoodDrink = 5,
     Bandage = 7,
     Other = 8,
-    VantusRune = 9
+    VantusRune = 9,
+    UtilityCurio = 10,
+    CombatCurio = 11,
+    Relic = 12
 };
 
 local ItemContainerSubclass = {
@@ -224,7 +227,10 @@ U.ItemClass = {
         { id = ItemConsumableSubclass.FoodDrink },
         { id = ItemConsumableSubclass.Bandage },
         { id = ItemConsumableSubclass.Other },
-        { id = ItemConsumableSubclass.VantusRune }
+        { id = ItemConsumableSubclass.VantusRune },
+        { id = ItemConsumableSubclass.UtilityCurio },
+        { id = ItemConsumableSubclass.CombatCurio },
+        { id = ItemConsumableSubclass.Relic }
     }},
     { id = Enum.ItemClass.Container, subClass = {
         { id = ItemContainerSubclass.Bag },
@@ -350,14 +356,6 @@ U.ItemClass = {
         { id = ItemQuiverSubclass.Quiver },
         { id = ItemQuiverSubclass.AmmoPouch }
     }},
-    { id = Enum.ItemClass.Housing, subClass = {
-        { id = ItemHousingSubclass.Decor },
-        { id = ItemHousingSubclass.Dye },
-        { id = ItemHousingSubclass.Room },
-        { id = ItemHousingSubclass.RoomCustomization },
-        { id = ItemHousingSubclass.ExteriorCustomization },
-        { id = ItemHousingSubclass.ServiceItem }
-    }},
     { id = Enum.ItemClass.Questitem },
     { id = Enum.ItemClass.Key, subClass = {
         { id = ItemKeySubclass.Key },
@@ -414,5 +412,13 @@ U.ItemClass = {
         { id = ItemProfessionSubclass.Jewelcrafting },
         { id = ItemProfessionSubclass.Inscription },
         { id = ItemProfessionSubclass.Archaeology }
+    }},
+    { id = Enum.ItemClass.Housing, subClass = {
+        { id = ItemHousingSubclass.Decor },
+        { id = ItemHousingSubclass.Dye },
+        { id = ItemHousingSubclass.Room },
+        { id = ItemHousingSubclass.RoomCustomization },
+        { id = ItemHousingSubclass.ExteriorCustomization },
+        { id = ItemHousingSubclass.ServiceItem }
     }}
 };
