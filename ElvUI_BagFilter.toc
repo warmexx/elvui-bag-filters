@@ -1,8 +1,24 @@
-## Interface: 120001
-## Title: |cff1784d1ElvUI|r Bag Filters
+## Interface: 120107, 50504, 20506, 16001, 11509
+## Title: |cff1784d1ElvUI|r Bag Filters [AllowLoadGameType standard]
+## Title: |cff1784d1ElvUI|r |cfd9b9b9bMists|r Bag Filters [AllowLoadGameType mists]
+## Title: |cff1784d1ElvUI|r |cfd9b9b9bTBC|r Bag Filters [AllowLoadGameType tbc]
+## Title: |cff1784d1ElvUI|r |cfd9b9b9bClassic|r Bag Filters [AllowLoadGameType vanilla]
+## Title: |cff1784d1ElvUI|r |cfd9b9b9bForever|r Bag Filters [AllowLoadGameType camelot][ExcludeLoadGameType standard, classic]
 ## Version: @project-version@
 ## Author: Warmexx [Neighbours]
-## Dependencies: ElvUI
+## RequiredDeps: ElvUI
+## IconTexture: Interface\AddOns\ElvUI_BagFilter\BagFilter
+## Category-enUS: UI Overhaul
+## Category-deDE: UI-Überholung
+## Category-esES: Renovación de la UI
+## Category-esMX: Renovación de la UI
+## Category-itIT: Revisione dell'UI
+## Category-frFR: Révision de l'UI
+## Category-ptBR: Renovação da UI
+## Category-ruRU: Переработка интерфейса
+## Category-koKR: UI 개편
+## Category-zhCN: UI重构
+## Category-zhTW: UI重構
 ## X-Date: @project-date-iso@
 ## X-Donate: PayPal:warmexx AT wow-neighbours DOT com
 ## X-Website: https://github.com/warmexx/elvui-bag-filters
@@ -10,6 +26,10 @@
 ## X-WoWI-ID: 26030
 ## X-Wago-ID: WL6JJj6v
 
-Mainline\ItemClass.lua
+Mainline\ItemClass.lua [AllowLoadGameType standard]
+Mists\ItemClass.lua [AllowLoadGameType mists]
+BCC\ItemClass.lua [AllowLoadGameType tbc]
+Classic\ItemClass.lua [AllowLoadGameType vanilla]
+Forever\ItemClass.lua [AllowLoadGameType camelot][ExcludeLoadGameType standard, classic]
 
 Core\Load.xml

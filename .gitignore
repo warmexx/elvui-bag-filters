@@ -1,2 +1,4 @@
-.release/
-.vscode/
+.*
+!.gitignore
+!.github/
+!.pkgmeta
